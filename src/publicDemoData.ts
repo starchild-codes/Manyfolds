@@ -35,7 +35,7 @@ export const demoProfiles = {
 } as const
 
 export type DemoProfileId = keyof typeof demoProfiles
-export const demoSubjectChoices = ['Psychology', 'Computer Science', 'History', 'Chemistry', 'Economics', 'Design', 'Mathematics', 'Biology']
+export const demoSubjectChoices = ['Psychology', 'Computer Science', 'History', 'Chemistry', 'Economics', 'Design', 'Mathematics', 'Biology', 'Geography', 'Business Studies']
 export const demoSteps = ['Meet a student', 'Explore directions', 'Review a roadmap', 'Take the next step']
 
 export function initialDemoProfile(id: string | null): DemoProfileId {

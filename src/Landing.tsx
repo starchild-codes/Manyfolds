@@ -168,15 +168,16 @@ export default function Landing({ openDashboard }: { openDashboard: () => void }
               <em>More than one way forward.</em>
             </h1>
             <p className="hero-lead">
-              Manyfolds brings together subjects, skills, academics, priorities, and
-              circumstances so school counsellors and guidance teachers can explore options
-              with students, record decisions, and keep follow-ups connected.
+              Turn a student’s interests into a conversation, a reviewed AI roadmap,
+              and a practical next step. Manyfolds helps school counsellors keep
+              student context, decisions, and follow-ups connected.
             </p>
             <div className="hero-actions">
               <a className="demo-primary" href="/demo">Try the interactive demo <span aria-hidden="true">↗</span></a>
               <a href="/project">About the project</a>
             </div>
             <p className="hero-demo-note">A student-built project. Explore with fictional records, no account needed.</p>
+            <a className="landing-presentation-link" href="/demo?present=1">Present Manyfolds <span aria-hidden="true">↗</span></a>
             <p className="hero-proof">
               Whole-student signals <i /> Connected pathways <i /> Realistic trade-offs
             </p>

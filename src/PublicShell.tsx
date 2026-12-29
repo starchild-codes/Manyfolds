@@ -2,7 +2,7 @@ import { useEffect, type ReactNode } from 'react'
 import { Wordmark } from './Landing'
 import './PublicExperience.css'
 
-export default function PublicShell({ children, current = '' }: { children: ReactNode; current?: string }) {
+export default function PublicShell({ children, current = '', presenting = false }: { children: ReactNode; current?: string; presenting?: boolean }) {
   useEffect(() => {
     const url = 'https://www.manyfolds.in' + (current || '/')
     document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
@@ -12,7 +12,7 @@ export default function PublicShell({ children, current = '' }: { children: Reac
       document.querySelector('meta[property="og:url"]')?.setAttribute('content', 'https://www.manyfolds.in/')
     }
   }, [current])
-  return <div className="public-shell">
+  return <div className={'public-shell'+(presenting?' is-presenting':'')}>
     <a className="public-skip" href="#public-content">Skip to content</a>
     <header className="public-header">
       <a className="public-home" href="/" aria-label="Manyfolds home"><Wordmark /></a>

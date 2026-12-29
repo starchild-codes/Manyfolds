@@ -1,6 +1,24 @@
 # Manyfolds website and workflow verification
 
-Review date: 19 November 2026. Target: https://www.manyfolds.in.
+Review date: 29 December 2026. Target: https://www.manyfolds.in.
+
+## 29 December pitch release
+
+The public walkthrough now has a focused presentation view at `/demo?present=1`, profile/direction context, clearer step progress and responsive card/roadmap layouts. The original branching brand animation and visual identity are preserved. Presentation navigation supports Left/Right and Escape, with Left/Right shortcuts excluded from editable controls. A reviewed fictional plan can be downloaded as escaped, printable HTML, including the current checklist. Profile/subject/direction changes revoke approval and reset the previous plan's task progress. All preset subjects are visible and editable.
+
+The full **30/30 regression groups passed** on 29 December. Stateful demo tests cover approval, changes to inputs, task resets/limits and safe downloads. Server rendering covered all twelve profile/step combinations. This is not a browser screenshot, mobile layout or keyboard-interaction sign-off: both the browser host and native computer-use connection were unavailable.
+
+Current official NLSIU BA rules and dates were re-reviewed after the source removed past information-session notices. The university's current domestic BA LLB eligibility section and CLAT relationship were separately reviewed with a pinned section fingerprint. Past CLAT application deadlines remain withheld; a required examination relationship does not mean that applications are open. Ten NSP identity/application-window listings were reviewed through **31 December 2026**; the closed SC scheme was excluded and a currently open Ishan Uday listing included. These are limited, expiring field claims, not benefits or personal eligibility findings. At this check the catalogue contains 98 active claims, ten current scholarship listings and 21 pending candidates.
+
+The live provider smoke reached the unchanged configured models using fictional sparse evidence. The primary response failed factual validation and was rejected; the fallback returned schema-valid and factual-valid output. This verifies an available provider path for that fixture, not universal generation quality or a signed-in browser journey.
+
+A clean dependency installation repaired missing icon-package files. Compatible updates to Vite 8.1.7, es-toolkit 1.54.0 and fast-uri 3.1.9 address current published advisories; `npm audit` then reported zero known vulnerabilities. The full sweep predates those dependency updates; build/lint, core tests and targeted authentication/AI/production checks after the updates are recorded separately in `output/qa/dependency-refresh-checks.json`. The earlier full result is retained in `output/qa/release-sweep-before-dependency-refresh.json`. Node is constrained to the tested 24.x major, and unrelated local quiz projects are excluded from Vercel uploads.
+
+SMTP and a sender remain unconfigured in the current Supabase/local checks; inbox delivery is unverified. Email setup does not participate in the public presentation. The original-spec audit retains remaining product details. See [PITCH_WALKTHROUGH.md](PITCH_WALKTHROUGH.md) for a concise presentation path. Live publication evidence is added after deployment verification.
+
+Sources: [NLSIU BA](https://www.nls.ac.in/programme/b-a-hons/), [NLSIU BA LLB](https://www.nls.ac.in/programme/ba-llb-hons/), [NSP](https://scholarships.gov.in/All-Scholarships), [Vite advisory](https://github.com/advisories/GHSA-p4f5-76q4-ffq7), [es-toolkit advisory](https://github.com/advisories/GHSA-mc5p-3gj7-h877), [fast-uri advisory](https://github.com/advisories/GHSA-w74x-v6f9-j3xg).
+
+The dated sections below retain historical evidence and counts.
 
 ## 19 November release check
 

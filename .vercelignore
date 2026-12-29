@@ -4,6 +4,8 @@ node_modules
 !.env.example
 *.local
 semantic_saturation_starter
+chant-quiz
+twin-quiz
 imports
 reports
 output

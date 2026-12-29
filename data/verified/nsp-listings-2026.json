@@ -1,60 +1,60 @@
 {
   "source": "https://scholarships.gov.in/All-Scholarships",
   "cycle": "2026-27",
-  "reviewedOn": "2026-11-19",
+  "reviewedOn": "2026-12-29",
   "reviewMethod": "source_audit",
   "scope": "Scheme identity and published general application window only. No benefit amount, qualifying conditions or personal eligibility.",
   "listings": [
     {
       "name": "AICTE - Swanath Scholarship Scheme ( Technical Degree) (Welfare Based Scheme)",
-      "hash": "0e69cc030472eb5d3bad58aabb4b9324e02b8221cddf466af426ba57cc220304",
-      "deadline": "2026-11-30"
+      "hash": "86ca1f6550dd9c3cd68b87f1a25b2eaac017fa471aac1bb0f28565e90f5d270a",
+      "deadline": "2026-12-31"
     },
     {
       "name": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Degree) (Merit Based Scheme)",
-      "hash": "19d0ef03e5d0102bec411b46e63dccd2333cf202f2cfdd1eb289b27b5f44f06c",
-      "deadline": "2026-11-30"
+      "hash": "193b4081b2b5281a9582d584420250e1cd9b5acee62a91c60afdd17e0b898795",
+      "deadline": "2026-12-31"
     },
     {
       "name": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Diploma) (Merit Based Scheme)",
-      "hash": "9d311e15cac20318bac7c3c95100073dd6e2ef3f025ab6b094b9d73ad0f490b1",
-      "deadline": "2026-11-30"
+      "hash": "c91a9604c67f0c266200e27d24141ac938568f0e97f36ec7219cdf52d3d819a2",
+      "deadline": "2026-12-31"
     },
     {
       "name": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma) (Welfare Based Scheme)",
-      "hash": "86590f71489df39485056570888a8b96032072296b10c902f0e94c06fec87598",
-      "deadline": "2026-11-30"
+      "hash": "12cd726d7489b227e3fcfe3d42c698b6e5f6e5ee181d0cffba1e3dd980c0febf",
+      "deadline": "2026-12-31"
     },
     {
       "name": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme)",
-      "hash": "cded27c57f5df775214b73fd6d2322670da88954b4217eb773c30262be384eb2",
-      "deadline": "2026-11-30"
+      "hash": "cc318267f172368dda6d8df6d371e26152d1be54427459c961008934b782addc",
+      "deadline": "2026-12-31"
     },
     {
       "name": "AICTE - Swanath Scholarship Scheme (Technical Diploma) (Welfare Based Scheme)",
-      "hash": "ef27452d7679233c04fcfee593b5c93f46c834c7024a99d70c8bd4851d6f5566",
-      "deadline": "2026-11-30"
+      "hash": "4f79a91832a89920ba64b7dfadc85c6848ac0f305f17f4f15665440ceff7f574",
+      "deadline": "2026-12-31"
     },
     {
       "name": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)",
-      "hash": "70f08120ae058dfe446771460ac563703a05f4fa14661c5a06c12a9b52d5b7f0",
-      "deadline": "2026-11-30"
+      "hash": "3f2c315389ef3861b1eaffda2ee7d471f87a4935743b35e6288a20c14da2b9bb",
+      "deadline": "2026-12-31"
     },
     {
       "name": "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)",
-      "hash": "bd86a62d730631cae30860e66e279fe3643150177c9d7f444a8bde7234429425",
-      "deadline": "2026-11-30"
+      "hash": "5c218b0f88627f5877a3e4fe0c51ba7fcd663c1f09828f6c944617853ba90212",
+      "deadline": "2026-12-31"
     },
     {
-      "name": "Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)",
-      "hash": "0c1bd0dbd022c49288f77e33f117fab3aa2b7b0881f3c2e77bcb977975774a25",
-      "deadline": "2026-11-30"
+      "name": "Ishan Uday Special Scholarship Scheme For NER (Merit Based Scheme)",
+      "hash": "3f18906fbf4d1c1ee820dee8cf5b5735bf6b3c1897f7a30e3e534689a5d68605",
+      "deadline": "2026-12-31"
     },
     {
       "name": "PM YASASVI Central Sector Scheme Of Top Class Education In Schools For OBC, EBC And DNT Students (Merit Based Scheme)",
-      "hash": "8643dfb7a2388a853635862cd0eae3e8178b970e088254df3b3625326204c504",
-      "deadline": "2026-11-30"
+      "hash": "3bdab27914ec55c333d778df0adf88a4caa77c1995616945c44a1920a3dc7ea1",
+      "deadline": "2026-12-31"
     }
   ],
-  "reviewAfter": "2026-11-30"
+  "reviewAfter": "2026-12-31"
 }
